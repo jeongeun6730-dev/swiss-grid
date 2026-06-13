@@ -1,0 +1,6 @@
+{
+  "name": "Swiss Poster Archive",
+  "description": "A minimalist graphic poster archive featuring a clean, grid-based Swiss design system with Helvetica typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
